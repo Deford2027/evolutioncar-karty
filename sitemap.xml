@@ -81,12 +81,13 @@
   <url><loc>https://evolutioncar.by/catalog/byd/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/kia/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/geely/</loc></url>
-  <url><loc>https://evolutioncar.by/catalog/bmw/</loc></url>
-  <url><loc>https://evolutioncar.by/catalog/hyundai/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/zeekr/</loc></url>
-  <url><loc>https://evolutioncar.by/catalog/genesis/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/bmw/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/lixiang/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/hyundai/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/genesis/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/audi/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/avatr/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/changan/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/denza/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/honda/</loc></url>
@@ -98,13 +99,12 @@
   <url><loc>https://evolutioncar.by/catalog/lynk-co/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/volvo/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/voyah/</loc></url>
-  <url><loc>https://evolutioncar.by/catalog/avatr/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/xiaomi/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/deepal/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/faw/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/nissan/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/tesla/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/toyota/</loc></url>
-  <url><loc>https://evolutioncar.by/catalog/xiaomi/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/aito/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/alfa-romeo/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/gac/</loc></url>
@@ -253,6 +253,16 @@
   <url><loc>https://evolutioncar.by/catalog/hongqi/h9/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/lixiang/mega/</loc></url>
   <url><loc>https://evolutioncar.by/catalog/byd/yuan-up/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/lixiang/i6/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/lixiang/i8/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/lixiang/i9/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/zeekr/001-fr/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/zeekr/007-gt/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/zeekr/009-grand/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/zeekr/mix/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/avatr/06/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/avatr/07/</loc></url>
+  <url><loc>https://evolutioncar.by/catalog/xiaomi/su7-ultra/</loc></url>
   <url><loc>https://evolutioncar.by/policy/</loc></url>
   <url><loc>https://evolutioncar.by/terms/</loc></url>
   <url><loc>https://evolutioncar.by/agreement/</loc></url>

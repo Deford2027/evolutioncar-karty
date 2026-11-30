@@ -1,6 +1,6 @@
 # Evolution Car
 
-> Автосалон в Минске: автомобили из Китая, Южной Кореи, США и Европы — в наличии и под заказ. 139 моделей 37 марок, из них 3 в наличии. Берём на себя подбор, покупку, доставку, таможенное оформление и документы для постановки на учёт.
+> Автосалон в Минске: автомобили из Китая, Южной Кореи, США и Европы — в наличии и под заказ. 149 моделей 39 марок, из них 3 в наличии. Берём на себя подбор, покупку, доставку, таможенное оформление и документы для постановки на учёт.
 
 Компания: ООО «Тренд Экспресс Авто», УНП 193710155. Шоурум: г. Минск, проспект Машерова, 15/4. Телефон: +375 (29) 135-88-88. Часы работы: Ежедневно, 09:00 – 18:00.
 Цены указаны ориентировочно «под ключ» в долларах и белорусских рублях и не являются публичной офертой:
@@ -9,7 +9,7 @@
 ## Основные страницы
 
 - [Главная](https://evolutioncar.by/): о компании и условиях покупки
-- [Каталог автомобилей](https://evolutioncar.by/catalog/): все 139 моделей с ценами и характеристиками
+- [Каталог автомобилей](https://evolutioncar.by/catalog/): все 149 моделей с ценами и характеристиками
 - [Доставка и растаможка](https://evolutioncar.by/dostavka-i-rastamozhka/): сроки, маршруты, из чего складывается цена
 - [Сервис и гарантия](https://evolutioncar.by/servis/): обслуживание после покупки, диагностика, электроника, запчасти, условия гарантии
 - [Пригнанные автомобили](https://evolutioncar.by/portfolio/): примеры выполненных поставок
@@ -28,27 +28,27 @@
 ## Подборки каталога
 
 - [В наличии](https://evolutioncar.by/catalog/v-nalichii/): 3 автомобилей
-- [Под заказ](https://evolutioncar.by/catalog/pod-zakaz/): 26 автомобилей
+- [Под заказ](https://evolutioncar.by/catalog/pod-zakaz/): 33 автомобилей
 - [С пробегом](https://evolutioncar.by/catalog/s-probegom/): 26 автомобилей
-- [Электромобили](https://evolutioncar.by/catalog/elektromobili/): 58 автомобилей
-- [Гибриды](https://evolutioncar.by/catalog/gibridy/): 27 автомобилей
-- [Из Китая](https://evolutioncar.by/catalog/iz-kitaya/): 86 автомобилей
+- [Электромобили](https://evolutioncar.by/catalog/elektromobili/): 65 автомобилей
+- [Гибриды](https://evolutioncar.by/catalog/gibridy/): 30 автомобилей
+- [Из Китая](https://evolutioncar.by/catalog/iz-kitaya/): 96 автомобилей
 - [Из Кореи](https://evolutioncar.by/catalog/iz-korei/): 26 автомобилей
 - [Из Европы](https://evolutioncar.by/catalog/iz-evropy/): 0 автомобилей
 - [Из США](https://evolutioncar.by/catalog/iz-ssha/): 28 автомобилей
 
 ## Марки
 
+- [Geely](https://evolutioncar.by/catalog/geely/): 14 моделей
 - [BYD](https://evolutioncar.by/catalog/byd/): 12 моделей
 - [Kia](https://evolutioncar.by/catalog/kia/): 11 моделей
-- [Geely](https://evolutioncar.by/catalog/geely/): 10 моделей
 - [Zeekr](https://evolutioncar.by/catalog/zeekr/): 10 моделей
 - [BMW](https://evolutioncar.by/catalog/bmw/): 8 моделей
 - [Lixiang](https://evolutioncar.by/catalog/lixiang/): 8 моделей
+- [Avatr](https://evolutioncar.by/catalog/avatr/): 6 моделей
 - [Hyundai](https://evolutioncar.by/catalog/hyundai/): 6 моделей
 - [Genesis](https://evolutioncar.by/catalog/genesis/): 5 моделей
 - [Audi](https://evolutioncar.by/catalog/audi/): 4 моделей
-- [Avatr](https://evolutioncar.by/catalog/avatr/): 4 моделей
 - [Changan](https://evolutioncar.by/catalog/changan/): 4 моделей
 - [Denza](https://evolutioncar.by/catalog/denza/): 4 моделей
 - [Honda](https://evolutioncar.by/catalog/honda/): 4 моделей
@@ -57,6 +57,7 @@
 - [Chevrolet](https://evolutioncar.by/catalog/chevrolet/): 3 моделей
 - [Ford](https://evolutioncar.by/catalog/ford/): 3 моделей
 - [Hongqi](https://evolutioncar.by/catalog/hongqi/): 3 моделей
+- [Lynk & Co](https://evolutioncar.by/catalog/lynk-co/): 3 моделей
 - [Lynk&CO](https://evolutioncar.by/catalog/lynk-co/): 3 моделей
 - [Volvo](https://evolutioncar.by/catalog/volvo/): 3 моделей
 - [Voyah](https://evolutioncar.by/catalog/voyah/): 3 моделей
@@ -75,6 +76,7 @@
 - [Leapmotor](https://evolutioncar.by/catalog/leapmotor/): 1 моделей
 - [Lotus](https://evolutioncar.by/catalog/lotus/): 1 моделей
 - [Polestar](https://evolutioncar.by/catalog/polestar/): 1 моделей
+- [Xpeng](https://evolutioncar.by/catalog/xpeng/): 1 моделей
 - [Yangwang](https://evolutioncar.by/catalog/yangwang/): 1 моделей
 
 ## Конфигураторы комплектаций
